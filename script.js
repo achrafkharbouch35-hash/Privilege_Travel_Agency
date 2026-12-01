@@ -20,6 +20,257 @@ const CONFIG = {
 
 const TOURS = [
 {
+id:"reveillon-2027-merzouga-ouarzazate",
+
+name:"Spécial Réveillon 2027 – Merzouga",
+
+destination:"Merzouga • Rissani • Erfoud • Tinghir • Gorges Todgha • Kelaat M'Gouna • Aït Ben Haddou • Ouarzazate • Marrakech",
+
+category:"desert",
+
+duration:"5 jours / 3 nuits",
+
+price:2490,
+
+rating:5.0,
+
+badge:"RÉVEILLON 2027",
+
+image:"ppm2.jpeg",
+
+
+description:
+"Un voyage de luxe pour fêter le Nouvel An 2027 dans le désert : Merzouga, Rissani, Erfoud, Gorges du Todgha, Ouarzazate, Aït Ben Haddou et Marrakech. Soirée de réveillon avec Gnaoua, orchestre populaire et DJ, coucher de soleil sur les dunes et hôtels 4 étoiles.",
+
+
+dates:[
+"30 décembre 2026–03 janvier 2027"
+],
+
+
+program:[
+
+{
+time:"JOUR 1 — 19:00",
+label:"Départ de Casablanca — devant la gare Casa Voyageurs"
+},
+
+{
+time:"20:00",
+label:"Départ de Mohammedia — devant Marjane"
+},
+
+{
+time:"20:45",
+label:"Départ de Rabat — devant la gare Rabat Agdal"
+},
+
+{
+time:"21:45",
+label:"Départ de Kénitra — devant Marjane, à partir de 6 participants"
+},
+
+{
+time:"Soirée",
+label:"Dîner à Sidi Allal El Bahraoui, puis route de nuit vers le sud-est"
+},
+
+
+{
+time:"JOUR 2 — Matin",
+label:"Petit déjeuner puis arrêt à Aïn Aati pour acheter le chèche saharien et des cadeaux locaux"
+},
+
+{
+time:"Matin",
+label:"Arrivée à l'hôtel à Erfoud, répartition des chambres (doubles ou triples), repos et baignade à la piscine"
+},
+
+{
+time:"Midi",
+label:"Départ vers Rissani, découverte de la ville des dattes et berceau de la dynastie alaouite au Tafilalet"
+},
+
+{
+time:"Midi",
+label:"Déjeuner (medfouna, salade, poulet, fruits, thé saharien)"
+},
+
+{
+time:"Après-midi",
+label:"Direction Merzouga. Excursion en 4×4 de 2 heures (optionnelle, 150 DH) : musée de la vieille voiture, Dar Gnaoua, mines de plomb, frontière algérienne et rencontre avec les nomades"
+},
+
+{
+time:"Fin d'après-midi",
+label:"Montée sur la dune et coucher de soleil depuis le sommet des dunes"
+},
+
+{
+time:"Soir",
+label:"Retour à l'hôtel et dîner buffet"
+},
+
+{
+time:"Nuit",
+label:"Soirée du Nouvel An 2027 : accueil Gnaoua, daqqa marrakchia, orchestre populaire, DJ et gâteau du réveillon"
+},
+
+{
+time:"Nuit",
+label:"Nuit à l'hôtel à Erfoud"
+},
+
+
+{
+time:"JOUR 3 — Matin",
+label:"Petit déjeuner puis arrêt à l'oasis du Drâa"
+},
+
+{
+time:"Matin",
+label:"Gorges du Todgha : temps libre pour se promener et profiter du site"
+},
+
+{
+time:"Midi",
+label:"Déjeuner à Tinghir"
+},
+
+{
+time:"Après-midi",
+label:"Route vers Ouarzazate, arrêt à la coopérative de produits à base de roses à Kelaat M'Gouna (temps libre pour le shopping)"
+},
+
+{
+time:"Soir",
+label:"Arrivée à Ouarzazate, installation à l'hôtel 4★, détente à la piscine et dîner buffet"
+},
+
+
+{
+time:"JOUR 4 — 08:00",
+label:"Petit déjeuner"
+},
+
+{
+time:"Matin",
+label:"Visite du musée du cinéma de Ouarzazate (entrée incluse) et tour des studios pour découvrir des films qui y ont été tournés"
+},
+
+{
+time:"Matin",
+label:"Kasbah d'Aït Ben Haddou, inscrite par l'UNESCO au patrimoine mondial depuis 1987 : histoire du site et balade dans la région"
+},
+
+{
+time:"Midi",
+label:"Direction Tadart pour le déjeuner, puis route vers Marrakech"
+},
+
+{
+time:"Après-midi",
+label:"Arrivée à l'hôtel à Marrakech, répartition des chambres (doubles ou triples), temps libre pour se reposer et se doucher"
+},
+
+{
+time:"Soir",
+label:"Balade nocturne à Marrakech : tour en calèche, place Jemaa el-Fna et mosquée de la Koutoubia"
+},
+
+{
+time:"Soir",
+label:"Dîner puis retour à l'hôtel"
+},
+
+
+{
+time:"JOUR 5 — 06:00",
+label:"Montgolfière (optionnelle) : départ vers le site d'envol à Ouled Ben Rahmoun, vol au lever du soleil à environ 2000 m d'altitude, photos et vidéos panoramiques, petit déjeuner sur place"
+},
+
+{
+time:"Matin",
+label:"Pour les participants sans montgolfière : petit déjeuner à l'hôtel, libération des chambres et préparation du départ"
+},
+
+{
+time:"Matin",
+label:"Palmeraie de Marrakech et balade en quad (optionnelle)"
+},
+
+{
+time:"Midi",
+label:"Déjeuner"
+},
+
+{
+time:"Après-midi",
+label:"Départ retour : arrivée à Casablanca, puis Mohammedia, Rabat et Kénitra"
+}
+
+],
+
+
+included:[
+
+"Transport touristique aller-retour",
+
+"1 nuit à l'hôtel Belere à Erfoud",
+
+"1 nuit à l'hôtel El Baraka à Ouarzazate",
+
+"1 nuit à l'hôtel Rawabi à Marrakech",
+
+"Tous les petits déjeuners",
+
+"Déjeuner à Rissani",
+
+"2 dîners à l'hôtel",
+
+"Soirée du Nouvel An 2027",
+
+"Entrée au musée du cinéma de Ouarzazate",
+
+"Encadrement et animation durant tout le voyage"
+
+],
+
+
+excluded:[
+
+"Excursion en 4×4 à Merzouga 150 DH (optionnelle)",
+
+"Montgolfière (optionnelle)",
+
+"Quad dans la Palmeraie (optionnel)",
+
+"Repas non mentionnés",
+
+"Dépenses personnelles"
+
+],
+
+
+reservation:
+"Pour réserver, envoyez par WhatsApp au 0675296774 votre nom complet, votre numéro de CIN, la date de voyage choisie et votre numéro de téléphone. Confirmez avec le paiement total ou un acompte de 500 DH par virement bancaire, ou directement à l'agence de Casablanca, puis envoyez la photo du reçu par WhatsApp.",
+
+
+conditions:[
+
+"Réservation confirmée après envoi du reçu de paiement",
+
+"Départ de Kénitra à partir de 6 participants",
+
+"Places limitées selon disponibilité",
+
+"Le programme peut être modifié pour assurer le bon déroulement du voyage"
+
+]
+
+},
+   
+   {
 id:"evasion-maroc-ouzoud-agafay",
 
 name:"Évasion Maroc",
