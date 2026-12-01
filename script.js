@@ -20,6 +20,254 @@ const CONFIG = {
 
 const TOURS = [
 {
+id:"reveillon-2027-agadir-essaouira",
+
+name:"Réveillon 2027 – Agadir – Essaouira",
+
+destination:"Agadir • Taghazout • Aghroud • Dunes de Timlaline • Imsouane • Essaouira • Diabat",
+
+category:"plages",
+
+duration:"4 jours / 3 nuits",
+
+price:2349,
+
+rating:5.0,
+
+badge:"SOIRÉE VIP",
+
+image:"ppm3.jpeg",
+
+
+description:
+"Un voyage spécial réveillon 2027 entre mer, nature et aventure sur la côte atlantique : Agadir, Taghazout, Aghroud, les dunes de Timlaline, Imsouane, Essaouira et Diabat. Hôtels 4 étoiles, soirée VIP du Nouvel An avec dîner de gala et balade en yacht dans la baie d'Agadir.",
+
+
+dates:[
+"31 décembre 2026–03 janvier 2027"
+],
+
+
+program:[
+
+{
+time:"JOUR 1 — 08:00",
+label:"Départ de Tanger (supplément de 300 DH)"
+},
+
+{
+time:"09:00",
+label:"Départ de Rabat — devant la gare Rabat Agdal"
+},
+
+{
+time:"10:00",
+label:"Départ de Mohammedia — devant l'École Majorelle"
+},
+
+{
+time:"11:00",
+label:"Départ de Casablanca — devant la gare Casa Voyageurs"
+},
+
+{
+time:"Midi",
+label:"Pause déjeuner dans une aire de repos"
+},
+
+{
+time:"Après-midi",
+label:"Arrivée à Agadir, installation à l'hôtel Oasis et répartition des chambres (doubles ou triples), repos et préparation de la soirée du Nouvel An 2027"
+},
+
+{
+time:"Soirée",
+label:"Soirée VIP : accueil avec dakka marrakchia et cocktail, dîner de gala, DJ non stop, orchestre, groupe Flamingo, Gnaoua, Ahidous et show Tanoura"
+},
+
+{
+time:"Nuit",
+label:"Possibilité de prolonger la soirée dans une boîte de nuit de la marina d'Agadir"
+},
+
+
+{
+time:"JOUR 2 — Matin",
+label:"Petit déjeuner à l'hôtel"
+},
+
+{
+time:"Matin",
+label:"Taghazout, village côtier réputé pour ses plages, ses cafés face à l'océan et le surf : temps libre et photos"
+},
+
+{
+time:"Midi",
+label:"Déjeuner"
+},
+
+{
+time:"Après-midi",
+label:"Marina d'Agadir et balade en yacht dans la baie d'Agadir, puis retour à l'hôtel"
+},
+
+{
+time:"Soir",
+label:"Sortie nocturne à la marina d'Agadir : cafés, restaurants et vue sur le port et les yachts"
+},
+
+{
+time:"Soir",
+label:"Dîner puis retour à l'hôtel et nuit"
+},
+
+
+{
+time:"JOUR 3 — Matin",
+label:"Petit déjeuner à l'hôtel"
+},
+
+{
+time:"08:00",
+label:"Départ vers Essaouira par la route côtière"
+},
+
+{
+time:"Matin",
+label:"Aghroud, le village aux maisons colorées : temps libre et photos"
+},
+
+{
+time:"Matin",
+label:"Dunes de Timlaline : temps libre et photos au milieu des dunes dorées face à l'océan"
+},
+
+{
+time:"Midi",
+label:"Plage d'Imsouane : déjeuner, détente et photos face à l'océan"
+},
+
+{
+time:"Après-midi",
+label:"Route vers Essaouira, installation à l'hôtel Hôtel des Îles et repos"
+},
+
+{
+time:"Soir",
+label:"Balade nocturne dans Essaouira : remparts, ruelles traditionnelles et port historique"
+},
+
+{
+time:"Soirée",
+label:"Dîner, avec possibilité d'organiser une soirée dans un restaurant classé de la ville selon envie"
+},
+
+{
+time:"Nuit",
+label:"Retour à l'hôtel et nuit à Essaouira"
+},
+
+
+{
+time:"JOUR 4 — Matin",
+label:"Petit déjeuner à l'hôtel"
+},
+
+{
+time:"09:00",
+label:"Plage de Diabat et balade à cheval sur la plage (optionnelle). Les autres participants peuvent profiter de l'hôtel et de sa piscine"
+},
+
+{
+time:"11:30",
+label:"Départ de l'hôtel"
+},
+
+{
+time:"Matin",
+label:"Découverte d'Essaouira : port historique et bateaux de pêche bleus, remparts et Skala, médina et boutiques d'artisanat"
+},
+
+{
+time:"Après-midi",
+label:"Départ retour vers Casablanca"
+},
+
+{
+time:"Après-midi",
+label:"Arrêt à Ounagha : visite d'une coopérative d'argan et d'amlou"
+},
+
+{
+time:"Midi",
+label:"Déjeuner dans une aire de repos"
+},
+
+{
+time:"Fin",
+label:"Arrivée à Casablanca, puis Mohammedia, puis Rabat"
+}
+
+],
+
+
+included:[
+
+"Transport touristique climatisé aller-retour",
+
+"2 nuits à l'hôtel Oasis à Agadir",
+
+"1 nuit à l'hôtel Hôtel des Îles à Essaouira",
+
+"Dîner de la soirée du Nouvel An",
+
+"Soirée VIP réveillon 2027",
+
+"3 petits déjeuners",
+
+"Encadrement et accompagnement durant tout le voyage"
+
+],
+
+
+excluded:[
+
+"Supplément départ de Tanger 300 DH",
+
+"Balade à cheval à Diabat (optionnelle)",
+
+"Soirée dans un restaurant classé à Essaouira (optionnelle)",
+
+"Boîte de nuit à la marina d'Agadir (optionnelle)",
+
+"Repas non mentionnés",
+
+"Dépenses personnelles"
+
+],
+
+
+reservation:
+"Contactez l'un des organisateurs par WhatsApp au 0675296774 avec votre numéro de CIN, votre nom complet et votre numéro de téléphone. Réservez votre place en payant le montant total ou un acompte de 500 DH sur l'un des comptes bancaires de l'agence, ou en visitant l'agence à Aïn Sebaâ, Casablanca.",
+
+
+conditions:[
+
+"Hôtels 4 étoiles",
+
+"Places limitées selon disponibilité",
+
+"En cas d'annulation, prévenir l'agence suffisamment à l'avance avant le départ",
+
+"Aucune réclamation n'est acceptée en cas d'absence le jour du départ",
+
+"Le programme peut être modifié pour assurer le bon déroulement du voyage"
+
+]
+
+},
+   
+   {
 id:"reveillon-2027-merzouga-ouarzazate",
 
 name:"Spécial Réveillon 2027 – Merzouga",
