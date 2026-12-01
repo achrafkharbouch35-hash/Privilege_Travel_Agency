@@ -20,6 +20,225 @@ const CONFIG = {
 
 const TOURS = [
 {
+id:"reveillon-2027-azrou-ifrane-fes",
+
+name:"Réveillon 2027 – Azrou – Ifrane – Fès",
+
+destination:"Azrou • Ifrane • Sources de l'Oum Er-Rbia • Lacs de l'Atlas • Fès • Moulay Yaacoub",
+
+category:"montagne",
+
+duration:"4 jours / 3 nuits",
+
+price:1790,
+
+rating:5.0,
+
+badge:"RÉVEILLON 2027",
+
+image:"ppm.jpeg",
+
+
+description:
+"Un voyage de luxe pour fêter le Nouvel An 2027 dans le Moyen Atlas et à Fès : forêts de cèdres, lacs naturels, sources de l'Oum Er-Rbia, Ifrane la « Suisse du Maroc », Imouzzer Kandar, bains thermaux de Moulay Yaacoub et médina de Fès. Soirée du réveillon à l'hôtel avec DJ, orchestre et Ahidous.",
+
+
+dates:[
+"31 décembre 2026–03 janvier 2027"
+],
+
+
+program:[
+
+{
+time:"JOUR 1 — 10:00",
+label:"Départ de Casablanca — devant la gare Casa Voyageurs"
+},
+
+{
+time:"11:00",
+label:"Départ de Mohammedia — devant Marjane"
+},
+
+{
+time:"12:00",
+label:"Départ de Rabat — devant la gare Rabat Agdal"
+},
+
+{
+time:"Midi",
+label:"Déjeuner à Boufekrane puis route vers Azrou, charmante ville de montagne du Moyen Atlas"
+},
+
+{
+time:"Après-midi",
+label:"Arrivée à l'hôtel Amrous Dar Maroc, accueil et répartition des chambres (doubles ou triples), temps libre pour se reposer"
+},
+
+{
+time:"Soir",
+label:"Dîner à l'hôtel"
+},
+
+{
+time:"Nuit",
+label:"Soirée du Nouvel An 2027 à l'hôtel : DJ, orchestre avec Cheikhat Zayane, troupe Ahidous et gâteau du réveillon"
+},
+
+{
+time:"Nuit",
+label:"Nuit à l'hôtel à Azrou"
+},
+
+
+{
+time:"JOUR 2 — Matin",
+label:"Petit déjeuner à l'hôtel"
+},
+
+{
+time:"Matin",
+label:"Lac Aguelmam Azegza : temps libre pour profiter du paysage et prendre des photos"
+},
+
+{
+time:"Midi",
+label:"Sources de l'Oum Er-Rbia : balade au milieu des eaux et de la verdure, puis déjeuner dans la région"
+},
+
+{
+time:"Après-midi",
+label:"Lac Ouiouane : temps libre pour se promener et se détendre"
+},
+
+{
+time:"Soir",
+label:"Retour à l'hôtel à Azrou, repos, dîner à l'hôtel et nuit"
+},
+
+
+{
+time:"JOUR 3 — Matin",
+label:"Petit déjeuner puis départ vers la forêt de cèdres et le célèbre cèdre Gouraud, vieux de plus de 820 ans"
+},
+
+{
+time:"Matin",
+label:"Rencontre avec les singes magots dans leur milieu naturel"
+},
+
+{
+time:"Matin",
+label:"Ifrane, la « Suisse du Maroc » : balade en ville et visite du célèbre Lion de l'Atlas"
+},
+
+{
+time:"Midi",
+label:"Imouzzer Kandar : déjeuner et temps libre pour découvrir la ville"
+},
+
+{
+time:"Après-midi",
+label:"Route vers Fès et installation à l'hôtel Nouzha ou équivalent"
+},
+
+{
+time:"Soir",
+label:"Bains thermaux de Moulay Yaacoub (bains classiques ou bains de Vichy, selon choix, disponibilité et conditions d'accès)"
+},
+
+{
+time:"Nuit",
+label:"Dîner puis retour à l'hôtel à Fès"
+},
+
+
+{
+time:"JOUR 4 — Matin",
+label:"Petit déjeuner puis journée de découverte de Fès : Bab Bou Jloud, Talaa Kebira et Talaa Sghira, quartier Rsif"
+},
+
+{
+time:"Matin",
+label:"Tanneries traditionnelles, jardins de Jnan Sbil et quartier Moulay Idriss"
+},
+
+{
+time:"Après-midi",
+label:"Temps libre pour le shopping (babouches, maroquinerie, poterie, souvenirs) et déjeuner"
+},
+
+{
+time:"Fin d'après-midi",
+label:"Départ retour vers Casablanca, Mohammedia et Rabat"
+}
+
+],
+
+
+included:[
+
+"Transport touristique climatisé aller-retour",
+
+"2 nuits à l'hôtel Amrous Dar Maroc à Azrou",
+
+"1 nuit à l'hôtel Nouzha à Fès ou équivalent",
+
+"3 petits déjeuners à l'hôtel",
+
+"2 dîners à l'hôtel à Azrou",
+
+"Soirée du Nouvel An 2027 à l'hôtel",
+
+"Animation et accompagnement durant tout le voyage",
+
+"Encadrement et organisation",
+
+"Frais d'organisation liés au programme"
+
+],
+
+
+excluded:[
+
+"Déjeuners",
+
+"Dîner à Fès",
+
+"Entrée aux bains de Moulay Yaacoub",
+
+"Achats et dépenses personnelles"
+
+],
+
+
+reservation:
+"Contactez l'un des organisateurs par WhatsApp au 0675296774 avec votre numéro de CIN, votre nom complet et votre numéro de téléphone. Réservez votre place en payant le montant total ou un acompte de 500 DH sur l'un des comptes bancaires de l'agence, ou en visitant l'agence à Aïn Sebaâ, Casablanca.",
+
+
+conditions:[
+
+"Réservation ouverte dans la limite des places disponibles",
+
+"Places numérotées selon l'ordre de réservation",
+
+"Les bains de Moulay Yaacoub sont soumis à la disponibilité et aux conditions d'accès",
+
+"Le programme peut subir de légères modifications pour assurer le bon déroulement du voyage",
+
+"Merci de respecter les horaires pour profiter pleinement du voyage",
+
+"En cas d'annulation, prévenir l'agence suffisamment à l'avance avant le départ",
+
+"Aucune réclamation n'est acceptée en cas d'absence le jour du départ",
+
+"Voyages de groupes, institutions et entreprises possibles sur demande"
+
+]
+
+},
+   
+   {
 id:"reveillon-2027-agadir-essaouira",
 
 name:"Réveillon 2027 – Agadir – Essaouira",
