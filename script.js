@@ -20,6 +20,204 @@ const CONFIG = {
 
 const TOURS = [
 {
+id:"evasion-maroc-ouzoud-agafay",
+
+name:"Évasion Maroc",
+
+destination:"Ouzoud • Bin El Ouidane • Marrakech • Désert d'Agafay",
+
+category:"aventure",
+
+duration:"4 jours / 3 nuits",
+
+price:1449,
+
+rating:5.0,
+
+badge:"4 ÉTOILES",
+
+image:"ppm.jpeg",
+
+
+description:
+"4 jours et 3 nuits en hôtels 4 étoiles entre nature, cascades et lacs, puis la ville rouge de Marrakech et une soirée exceptionnelle dans le désert d'Agafay sous la lune. Un voyage qui combine détente, aventure, divertissement et belles rencontres.",
+
+
+dates:[
+"07–10 décembre 2026",
+"10–13 décembre 2026",
+"08–11 janvier 2027",
+"14–17 janvier 2027",
+"25–28 janvier 2027",
+"28–31 janvier 2027"
+],
+
+
+program:[
+
+{
+time:"JOUR 1 — 18:00",
+label:"Départ de Rabat — devant la gare Rabat Agdal"
+},
+
+{
+time:"19:00",
+label:"Départ de Mohammedia — devant l'École Majorelle"
+},
+
+{
+time:"20:00",
+label:"Départ de Casablanca — devant la gare Casa Voyageurs"
+},
+
+{
+time:"Soirée",
+label:"Arrêt dîner à Béni Mellal"
+},
+
+{
+time:"Nuit",
+label:"Arrivée à l'hôtel à Azilal et répartition des chambres (doubles ou triples)"
+},
+
+
+{
+time:"JOUR 2 — Matin",
+label:"Petit déjeuner à l'hôtel"
+},
+
+{
+time:"Matin",
+label:"Barrage de Bin El Ouidane et balade en bateau d'une heure sur le lac"
+},
+
+{
+time:"Midi",
+label:"Route vers les cascades d'Ouzoud, déjeuner puis temps libre pour profiter du site et des boutiques traditionnelles"
+},
+
+{
+time:"Après-midi",
+label:"Balade en bateau au pied des cascades d'Ouzoud"
+},
+
+{
+time:"Soir",
+label:"Retour à l'hôtel, dîner, jeux collectifs et animations"
+},
+
+{
+time:"Nuit",
+label:"Nuit à l'hôtel à Azilal"
+},
+
+
+{
+time:"JOUR 3 — Matin",
+label:"Petit déjeuner puis départ vers Marrakech"
+},
+
+{
+time:"Midi",
+label:"Déjeuner au restaurant Ferkous"
+},
+
+{
+time:"Après-midi",
+label:"Arrivée à l'hôtel Oudaya à Marrakech, répartition des chambres (doubles ou triples) et temps libre pour se reposer"
+},
+
+{
+time:"Soir",
+label:"Soirée dans le désert d'Agafay : ambiance au clair de lune et dîner en plein air"
+},
+
+{
+time:"Nuit",
+label:"Balade nocturne à Marrakech : tour en calèche, place Jemaa el-Fna et mosquée de la Koutoubia"
+},
+
+{
+time:"Nuit",
+label:"Retour à l'hôtel, jeux et animations collectives, nuit à l'hôtel"
+},
+
+
+{
+time:"JOUR 4 — 06:00",
+label:"Montgolfière (optionnelle) : départ vers le site d'envol à Ouled Ben Rahmoun, vol au lever du soleil à environ 2000 m d'altitude, photos et vidéos panoramiques, petit déjeuner sur place"
+},
+
+{
+time:"Matin",
+label:"Pour les participants sans montgolfière : petit déjeuner à l'hôtel, libération des chambres et préparation du départ"
+},
+
+{
+time:"Matin",
+label:"Palmeraie de Marrakech et balade en quad (optionnelle)"
+},
+
+{
+time:"Midi",
+label:"Déjeuner"
+},
+
+{
+time:"Après-midi",
+label:"Départ retour vers les points de départ"
+}
+
+],
+
+
+included:[
+
+"Transport touristique climatisé aller-retour",
+
+"2 nuits à l'hôtel Atlas Day à Azilal",
+
+"1 nuit à l'hôtel Oudaya à Marrakech",
+
+"Tous les petits déjeuners",
+
+"Animation et accompagnement durant tout le voyage"
+
+],
+
+
+excluded:[
+
+"Déjeuners et dîners non mentionnés",
+
+"Montgolfière (optionnelle)",
+
+"Quad dans la Palmeraie (optionnel)",
+
+"Dépenses personnelles"
+
+],
+
+
+reservation:
+"Pour réserver, envoyez par WhatsApp au 0675296774 votre nom complet, votre numéro de CIN, la date de voyage choisie et votre numéro de téléphone. Confirmez avec le paiement total ou un acompte de 400 DH par virement bancaire, ou directement à l'agence de Casablanca, puis envoyez la photo du reçu par WhatsApp.",
+
+
+conditions:[
+
+"Hôtels 4 étoiles",
+
+"Réservation confirmée après envoi du reçu de paiement",
+
+"Places limitées selon disponibilité",
+
+"Le programme peut être modifié pour assurer le bon déroulement du voyage"
+
+]
+
+},
+   
+   {
 id:"azrou-ifrane-fes",
 
 name:"Azrou – Ifrane – Fès",
